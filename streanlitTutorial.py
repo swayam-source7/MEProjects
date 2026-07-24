@@ -6,7 +6,7 @@ import pandas as pd # it is used for data analytics
 st.title("Hello , streamlit")
 st.write(":streamlit: This is your first streamlit app")
 st.text("Lets go started ")
-st.write("My name is Mohit Tirpude")
+st.write("My name is Swayam Dethe")
 
 # conditional logic
 name = st.text_input("Enter yor Name :")
